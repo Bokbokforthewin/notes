@@ -1,0 +1,136 @@
+.todo-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.left-side {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex: 1;
+}
+
+
+.todo-card.completed{
+    opacity:.25;
+    background:#f3f4f6;
+}
+
+.todo-card.completed h3{
+    text-decoration:line-through;
+}
+
+.todo-card.completed .meta{
+    opacity:.7;
+}
+
+
+.meta {
+
+    display:flex;
+    gap:10px;
+
+    color:#666;
+
+    font-size:14px;
+
+}
+
+
+
+.priority {
+
+    padding:4px 10px;
+
+    border-radius:20px;
+
+}
+
+
+.priority.high {
+
+    background:#fee2e2;
+    color:#dc2626;
+
+}
+
+
+.priority.medium {
+
+    background:#fef3c7;
+    color:#d97706;
+
+}
+
+
+.priority.low {
+
+    background:#dcfce7;
+    color:#16a34a;
+
+}
+
+
+
+.actions button {
+
+    border:none;
+
+    background:none;
+
+    cursor:pointer;
+
+}
+
+.left-side{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.checkbox-container input{
+    width:20px;
+    height:20px;
+    cursor:pointer;
+    align-self:left;
+}
+
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+    width: 50%;
+    height: 30px;
+    border: 1px solid #5a5656;
+    border-radius: 4px;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+.input {
+    
+    width: 49%;
+    height: 30px;
+    padding: 1px;
+    border: 1px solid #000000;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.submit-button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 50%;
+    height: 30px;
+    margin-bottom: 10px;
+}
