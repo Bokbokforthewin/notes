@@ -134,3 +134,10 @@
     height: 30px;
     margin-bottom: 10px;
 }
+
+.form{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    padding:10px;
+}

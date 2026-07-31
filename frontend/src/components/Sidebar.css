@@ -11,6 +11,11 @@
 
 .sidebar h2 {
     margin-bottom: 30px;
+    color: #f8fafc;
+    font-size: 50px;
+    font-weight: bold;
+    font-family: 'Arial', sans-serif;
+    margin-top: 20px;
 }
 
 .sidebar nav {
@@ -28,4 +33,61 @@
 
 .sidebar a:hover {
     background: #334155;
+}
+
+.logo {
+    width: 25%;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.notes .notes-notes {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.sidebar-select {
+    width: 100%;
+    background: transparent;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: inherit;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    text-align: center;
+}
+
+.sidebar-select:hover {
+    background: #334155;
+}
+
+.sidebar-select:focus {
+    outline: none;
+    background: #334155;
+}
+
+.sidebar-select option {
+    background: #1e293b;
+    color: white;
 }
