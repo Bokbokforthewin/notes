@@ -14,24 +14,25 @@ function TodoForm({ onSubmit, editing }) {
         }
     }, [editing]);
 
-    const handleSubmit = (e) => {
+    const handleSubmit = async (e) => {
     e.preventDefault();
 
     if (!title.trim()) return;
 
-    console.log("Submitting:", {
-        title,
-        priority,
-    });
+    try {
+        await onSubmit({
+            title,
+            priority,
+        });
+    } catch (err) {
+        console.error(err);
+    }
 
-    onSubmit({
-        title,
-        priority,
-    });
 };
 
     return (
-        <form onSubmit={handleSubmit}>
+        <form onSubmit={handleSubmit} className="form">
+            <label htmlFor="title">Task Title: 
             <input
                 type="text"
                 value={title}
@@ -39,8 +40,9 @@ function TodoForm({ onSubmit, editing }) {
                 placeholder="Enter task..."
                 onChange={(e) => setTitle(e.target.value)}
             />
-            <br></br>
+            </label>
 
+            <label htmlFor="priority">Priority: 
             <select
                 value={priority}
                 className="dropdown"
@@ -50,7 +52,8 @@ function TodoForm({ onSubmit, editing }) {
                 <option value="medium">Medium</option>
                 <option value="low">Low</option>
             </select>
-            <br></br>
+            </label>
+            
             <button type="submit" className="submit-button">
                 {editing ? "Update" : "Add"}
             </button>
